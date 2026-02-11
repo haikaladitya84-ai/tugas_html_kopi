@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Beans Guide — Beranda</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --bg:#f5efe6;
+            --card:#fff;
+            --accent:#6b3e26;
+            --muted:#7b6b5a;
+            --glass: rgba(255,255,255,0.6);
+        }
+        *{box-sizing:border-box}
+        body{
+            margin:0;
+            font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: linear-gradient(180deg,#f7f3ee 0%,var(--bg) 100%);
+            color:#222;
+            -webkit-font-smoothing:antialiased;
+        }
+        .wrap{
+            max-width:1100px;
+            margin:32px auto;
+            padding:24px;
+        }
+        header{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:16px;
+            margin-bottom:20px;
+        }
+        .brand{display:flex;align-items:center;gap:12px}
+        .logo{
+            width:56px;height:56px;border-radius:8px;
+            background:linear-gradient(135deg,#8b5e3c,#3b2b20);
+            display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;
+            font-family:"Playfair Display";
+        }
+        nav a{color:var(--accent);text-decoration:none;font-weight:500;margin-left:12px}
+        .hero{
+            display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start;margin-bottom:28px;
+        }
+        .card{
+            background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(20,20,20,0.06);
+        }
+        .intro h1{
+            font-family:"Playfair Display";color:var(--accent);margin:0 0 8px 0;font-size:32px;
+        }
+        .intro p{color:var(--muted);margin:6px 0 14px 0;}
+        table{width:100%;border-collapse:collapse;margin-top:12px;border-radius:8px;overflow:hidden;background:var(--card)}
+        th,td{padding:12px;border-bottom:1px solid #eee;text-align:left}
+        th{background:linear-gradient(90deg,#6b3e26,#4a3528);color:#fff;font-weight:600}
+        td img{max-width:140px;height:auto;border-radius:8px;display:block}
+        .aside .cover{
+            height:200px;border-radius:8px;background: linear-gradient(120deg,#6b3e26,#2b1e16);
+            display:flex;align-items:center;justify-content:center;color:#fff;font-family:"Playfair Display";text-align:center;padding:12px;
+        }
+        .video-container iframe{width:100%;height:200px;border:0;border-radius:8px}
+        footer{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+        @media (max-width:980px){.hero{grid-template-columns:1fr}.video-container iframe{height:220px}}
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand">
+                <div class="logo">CB</div>
+                <div>
+                    <div style="font-weight:700;font-family:'Playfair Display';color:var(--accent)">Coffee Beans Guide</div>
+                    <div style="font-size:12px;color:var(--muted)">Panduan Arabica & Robusta</div>
+                </div>
+            </div>
+            <nav>
+                <a href="home_page.html">Beranda</a>
+                <a href="blogperbandingan beans.html">Perbandingan</a>
+                <a href="blog arabica.html">Arabica</a>
+                <a href="tentang.html"></a>
+            </nav>
+        </header>
+
+        <div class="hero">
+            <main class="card intro">
+                <h1>Spesifikasi Beans Arabica</h1>
+                <p>Arabica (Coffea arabica) dikenal karena profil rasa yang halus dan kompleks. Artikel ini membantu Anda memahami karakter dan spesifikasi biji Arabica serta perbandingannya dengan Robusta.</p>
+
+                <h2 style="margin-top:18px;color:#4a3528;font-family:'Playfair Display';font-size:20px">Jenis & Harga</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Jenis</th>
+                            <th>Foto</th>
+                            <th>Harga</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Arabica</td>
+                            <td><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr3dAKXRblYUmuVB73r52EiU1UkmIJAkisSA&s alt="Arabica coffee beans"></td>
+                            <td>Rp 159.990 / 250g</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Robusta</td>
+                            <td><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi49XBR3VBn8JILLtDpyOJI9rcSRO0AbyPyg&s alt="Robusta coffee beans"></td>
+                            <td>Rp 120.900 / 250g</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Blend</td>
+                            <td><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvA5P33CNPYHbzh6ajhpAeOl-Lg2LcoxZ1CQ&s alt="Coffee beans blend"></td>
+                            <td>Rp 171.110 / 250g</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+
+            <aside class="aside" style="display:flex;flex-direction:column;gap:16px">
+                <div class="card cover">
+                    Pilih biji sesuai selera — Arabica untuk kehalusan, Robusta untuk tenaga.
+                </div>
+
+                <div class="card video-container">
+                    <iframe src="https://www.youtube.com/embed/T5GX8yum_Ss" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin:0 0 8px 0;color:var(--accent);font-family:'Playfair Display'">Tips Singkat</h3>
+                    <ul style="margin:0;padding-left:18px;color:#333">
+                        <li>Giling sesuai metode seduh — coarse untuk French press, medium untuk drip.</li>
+                        <li>Rasio kopi:air sekitar 1:15–1:17 untuk hasil seimbang.</li>
+                        <li>Suhu ideal 92–96°C untuk ekstraksi optimal.</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+        </footer>
+    </div>
+</body>
+</html>
